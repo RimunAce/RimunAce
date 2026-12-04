@@ -1,9 +1,9 @@
 
-<img align="right" src="https://cdn.apis.rocks/cuz.jpg" alt="right" height="200"/>
+<img align="right" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bzxygqriaxwlk56jaeonv3td/bafkreieypwxmmuqb6glkxrlponck2wjam54w5w2f2u6ofydyfgh7xuu3iu" alt="right" height="200"/>
 
 ---
 
-◈ Profile Picture: I can't find. Sadly.
+◈ Profile Picture: [ewa](https://bsky.app/profile/did:plc:bzxygqriaxwlk56jaeonv3td/post/3n2uzwyo4p22b) 
 
 ◈ 最高の仲間: [Iyouka](https://x.com/iyouka_)
 
