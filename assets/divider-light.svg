@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="img" aria-labelledby="divider-light-title">
+  <title id="divider-light-title">Section divider</title>
+  <defs>
+    <linearGradient id="rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#11141C" stop-opacity="0" />
+      <stop offset="15%" stop-color="#11141C" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#11141C" stop-opacity="0.20" />
+      <stop offset="85%" stop-color="#11141C" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#11141C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .diamond-breath {
+      animation: diamond-pulse 4.5s ease-in-out infinite;
+    }
+    .traveller {
+      animation: glide-point 11s ease-in-out infinite alternate;
+    }
+    @keyframes diamond-pulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes glide-point {
+      0% { transform: translateX(90px); opacity: 0; }
+      12% { opacity: 0.85; }
+      88% { opacity: 0.85; }
+      100% { transform: translateX(810px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .diamond-breath { opacity: 0.9; }
+      .traveller { display: none; }
+    }
+  </style>
+
+  <line x1="0" y1="14" x2="434" y2="14" stroke="url(#rule-grad)" stroke-width="1" />
+  <line x1="466" y1="14" x2="900" y2="14" stroke="url(#rule-grad)" stroke-width="1" />
+
+  <circle class="traveller" cx="0" cy="14" r="1.8" fill="#755E22" />
+
+  <g class="diamond-breath">
+    <polygon points="450,6 458,14 450,22 442,14" fill="none" stroke="#755E22" stroke-width="1.2" />
+    <polygon points="450,10.5 453.5,14 450,17.5 446.5,14" fill="#755E22" />
+  </g>
+</svg>

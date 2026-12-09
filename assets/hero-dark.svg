@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Respire, Developer and Forester in Sabah, Malaysia</title>
+  <desc id="hero-dark-desc">Nocturnal profile header for Respire (RimunAce) with an animated orbital sculpture and Open to work status.</desc>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="898" height="246" rx="12" />
+    </clipPath>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090B10" />
+      <stop offset="65%" stop-color="#0D1018" />
+      <stop offset="100%" stop-color="#151923" />
+    </linearGradient>
+    <radialGradient id="orbit-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9B780" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#151923" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#090B10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="planet-fill" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#EDE3C4" />
+      <stop offset="55%" stop-color="#C9B780" />
+      <stop offset="100%" stop-color="#70623A" />
+    </radialGradient>
+  </defs>
+  <style>
+    .sans {
+      font-family: 'Manrope', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+    }
+    .rule-draw {
+      stroke-dasharray: 486;
+      stroke-dashoffset: 0;
+      animation: draw-rule 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .pulse-ring {
+      transform-origin: 50px 201px;
+      animation: status-pulse 3.2s ease-out infinite;
+    }
+    .orbit-inner {
+      transform-origin: 738px 124px;
+      animation: spin-cw 24s linear infinite;
+    }
+    .orbit-mid {
+      transform-origin: 738px 124px;
+      animation: spin-ccw 40s linear infinite;
+    }
+    .orbit-outer {
+      transform-origin: 738px 124px;
+      animation: spin-cw 62s linear infinite;
+    }
+    .star-a { animation: twinkle 5.4s ease-in-out infinite; }
+    .star-b { animation: twinkle 6.8s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 7.6s ease-in-out 2.8s infinite; }
+
+    @keyframes draw-rule {
+      from { stroke-dashoffset: 486; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes status-pulse {
+      0% { transform: scale(1); opacity: 0.65; }
+      75% { transform: scale(2.5); opacity: 0; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+    @keyframes spin-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 0.85; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .rule-draw {
+        stroke-dashoffset: 0;
+      }
+      .pulse-ring {
+        opacity: 0.25;
+        transform: scale(1.7);
+      }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="900" height="248" fill="url(#bg-grad)" />
+    <circle cx="738" cy="124" r="158" fill="url(#orbit-glow)" />
+
+    <!-- Subtle background stars around the observatory -->
+    <circle class="star-a" cx="596" cy="46" r="1.2" fill="#F2F3F6" opacity="0.6" />
+    <circle class="star-b" cx="844" cy="40" r="1.4" fill="#C9B780" opacity="0.7" />
+    <circle class="star-c" cx="628" cy="206" r="1.1" fill="#AEB5C4" opacity="0.55" />
+    <circle class="star-a" cx="862" cy="196" r="1.3" fill="#F2F3F6" opacity="0.6" />
+    <circle class="star-b" cx="678" cy="30" r="1" fill="#AEB5C4" opacity="0.5" />
+    <circle class="star-c" cx="792" cy="222" r="1.2" fill="#C9B780" opacity="0.6" />
+    <circle class="star-a" cx="568" cy="128" r="1" fill="#AEB5C4" opacity="0.45" />
+
+    <!-- Left editorial column -->
+    <text class="mono" x="44" y="48" font-size="11" letter-spacing="1.4" fill="#AEB5C4">◈ RESPIRE · @RIMUNACE · SABAH, MALAYSIA</text>
+    <text class="sans" x="44" y="102" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F2F3F6">Live, Love, Accept.</text>
+    <text class="sans" x="44" y="135" font-size="14.5" font-weight="400" fill="#AEB5C4">Developer and Forester. Enjoyer of many, hater of none(?).</text>
+
+    <line class="rule-draw" x1="44" y1="168" x2="530" y2="168" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+
+    <!-- Availability and contact line -->
+    <circle class="pulse-ring" cx="50" cy="201" r="4" fill="#C9B780" />
+    <circle cx="50" cy="201" r="4" fill="#C9B780" />
+    <text class="sans" x="64" y="205" font-size="13" font-weight="600" fill="#C9B780">Open to work</text>
+    <text class="mono" x="166" y="205" font-size="12" fill="#AEB5C4">·  respire.my  ·  hi@respire.my</text>
+
+    <!-- Right Webring Observatory sculpture -->
+    <g transform="rotate(-14 738 124)">
+      <circle cx="738" cy="124" r="34" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1" />
+      <circle cx="738" cy="124" r="62" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+      <circle cx="738" cy="124" r="62" fill="none" stroke="#C9B780" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="18 372" stroke-linecap="round" />
+      <circle cx="738" cy="124" r="92" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1" />
+
+      <g class="orbit-inner">
+        <circle cx="772" cy="124" r="3" fill="#C9B780" />
+      </g>
+      <g class="orbit-mid">
+        <circle cx="738" cy="62" r="3.5" fill="#F2F3F6" />
+      </g>
+      <g class="orbit-outer">
+        <circle cx="646" cy="124" r="2.6" fill="#AEB5C4" />
+      </g>
+
+      <!-- Central ringed planet -->
+      <ellipse cx="738" cy="124" rx="23" ry="6.5" fill="none" stroke="#C9B780" stroke-opacity="0.72" stroke-width="1.2" />
+      <circle cx="738" cy="124" r="11" fill="url(#planet-fill)" />
+      <path d="M 716.5 126.2 A 23 6.5 0 0 0 759.5 126.2" fill="none" stroke="#F2F3F6" stroke-opacity="0.75" stroke-width="1.2" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="246" rx="12" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+</svg>
