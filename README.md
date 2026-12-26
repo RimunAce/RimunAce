@@ -34,14 +34,19 @@ I'm **Respire**, a developer and forester based in Sabah, Malaysia. I build Wind
 
 ### Things I've Made
 
+<!-- projects:start -->
+
 | Project | What it does | Stack |
 |---|---|---|
-| [megu](https://github.com/RimunAce/megu) | Windows anime app for AniList with discovery, offline list sync, airing schedule, and playback | TypeScript · Tauri · Rust · React |
-| [VernierDNS](https://github.com/RimunAce/VernierDNS) | Native Windows DNS benchmark, automatic hysteresis switcher, Windows 11 DoH manager, and DNS leak tester | C# · .NET · WinForms |
-| [homepage](https://github.com/RimunAce/homepage) | Source for [respire.my](https://respire.my): diary, gallery, music player, AniList library, and Malaysian news | Next.js · TypeScript · Appwrite |
-| [l4d2-vscript-support](https://github.com/RimunAce/l4d2-vscript-support) | VS Code language support for Left 4 Dead 2 VScript: completions, hover, diagnostics, and engine API | TypeScript · VS Code · Squirrel |
-| [mcp-six-eyes](https://github.com/RimunAce/mcp-six-eyes) | MCP server giving text-only agents image understanding through vision APIs ([npm](https://www.npmjs.com/package/mcp-six-eyes)) | JavaScript · MCP |
-| [Marukov-JS](https://github.com/RimunAce/Marukov-JS) | Fast native Node.js bindings for the marukov Rust Markov chain text generator ([npm](https://www.npmjs.com/package/marukov-js)) | Rust · Node.js |
+| [discord.blood](<https://github.com/RimunAce/discord.blood>) | Discord API v10 library and bot runtime for Blood. | Blood |
+| [VernierDNS](<https://github.com/RimunAce/VernierDNS>) | Native Windows DNS benchmark, automatic hysteresis switcher, Windows 11 DoH manager, and DNS leak tester. | C# · .NET Framework 4.8 · Windows |
+| [MEGU](<https://github.com/RimunAce/megu>) | Anime, without the clutter. A Windows app for AniList with discovery, offline list sync, airing schedule and playback. | Tauri · Rust · TypeScript |
+| [l4d2-vscript-support](<https://github.com/RimunAce/l4d2-vscript-support>) | VS Code language server for Left 4 Dead 2 VScript (Squirrel) — completions, hover, diagnostics, and the full L4D2 engine API. | TypeScript · LSP · VS Code |
+| [mcp-six-eyes](<https://github.com/RimunAce/mcp-six-eyes>) | MCP server that gives text-only AI agents image understanding via vision APIs | MCP · TypeScript · OCR |
+
+<!-- projects:end -->
+
+[All projects](https://respire.my/#projects)
 
 ### Live Observatory
 
